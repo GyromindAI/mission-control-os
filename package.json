@@ -12,9 +12,9 @@
     "video:still": "npx remotion still src/remotion/index.tsx"
   },
   "dependencies": {
-    "@remotion/cli": "^4.0.482",
+    "@remotion/cli": "^4.0.549",
     "@remotion/player": "^4.0.482",
-    "@remotion/renderer": "^4.0.482",
+    "@remotion/renderer": "^4.0.549",
     "clsx": "^2.1.1",
     "lucide-react": "^1.18.0",
     "next": "16.2.9",
